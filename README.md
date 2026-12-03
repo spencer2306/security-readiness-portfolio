@@ -1,317 +1,236 @@
-# Spencer Karenbauer | Security Engineering Portfolio
 
-### Security Architect | Founder | Readiness Automation Builder
+# Spencer Karenbauer
 
-I build security readiness and compliance automation systems that help teams turn scattered inputs into structured, review-ready outputs across RMF, FedRAMP, CMMC, NIST 800-53, DevSecOps, cloud security, and vulnerability management.
+### Forward Deployed Solutions Engineer | Security Architect | Product Builder
 
-**Website:** https://blackopsadvisory.ai  
-**LinkedIn:** https://www.linkedin.com/in/spencer-karenbauer-137941129/  
-**Email:** spencer.karenbauer@blackopsadvisory.ai  
+I turn complex customer and technical problems into working software, automated workflows, and practical engineering solutions.
 
----
+My experience spans customer-facing systems architecture, enterprise application security, cloud automation, API integration, and product development. I founded and built BoaOps using Python, FastAPI and Docker, combining deterministic decision logic, evidence analysis, automated validation, and human approval safeguards to make complex security decisions more consistent, explainable, and actionable.
 
-## Portfolio Summary
+**Core strengths:** Customer discovery · Solution architecture · Python/FastAPI · Docker · REST APIs · AWS/Azure · Terraform · DevSecOps · Technical troubleshooting · Engineering delivery
 
-This portfolio highlights private MVPs, security automation workflows, and DevSecOps/compliance projects I have built or led.
+**[View My Live Engineering Portfolio](https://spencer2306.github.io/security-readiness-portfolio/)**
 
-My active repositories are private because they contain proprietary product logic, security-sensitive workflows, compliance decision logic, and client-adjacent implementation patterns. This portfolio provides a sanitized view of the work, including project scope, architecture, technical approach, outputs, and what I can walk through live.
+**[LinkedIn](https://www.linkedin.com/in/spencer-karenbauer-137941129/)** · **[BlackOps Advisory Group](https://blackopsadvisory.ai)** · **Email:** spencer.karenbauer@blackopsadvisory.ai
 
 ---
 
-## Featured Projects
+## Selected Engineering Work
 
-| Project | Type | What It Shows |
-|---|---|---|
-| BoaOps Readiness Engine | Private MVP / Product Build | Security readiness automation, evidence intake, artifact generation, AI-assisted compliance workflows |
-| ATO Accelerator | Private MVP / AWS-hosted Demo | RMF/ATO package generation, impact-level logic, document automation, compliance workflow design |
-| DevSecOps Tooling Assessment | Client Delivery / Advisory | AppSec tooling strategy, vulnerability workflow design, executive roadmap creation |
-
----
-
-# Project 1: BoaOps Readiness Engine
-
-**Type:** Private MVP / Security readiness platform  
-
-**Role:** Founder, product owner, security architect, builder  
-
-**Status:** Active MVP  
-
-**Demo:** https://drive.google.com/file/d/1_pCSkfOkBc07zE9z1-h_Xx0hTilop8Xt/view?usp=sharing
-
-The demo is sanitized and intentionally excludes proprietary logic, customer data, sensitive implementation details, and private repository code.
-
-**Repository:** Private due to proprietary product logic  
-
-## Problem
-
-Teams preparing for security reviews often have scattered evidence, incomplete documentation, unclear control narratives, and no clean way to determine whether they are ready for review.
-
-The challenge is not always that the work has not been done. Often, the issue is that the work has not been organized into a defensible package that a reviewer, assessor, or security authority can evaluate efficiently.
-
-## What I Built
-
-BoaOps is a readiness packaging engine that helps teams convert incomplete security and compliance inputs into structured, review-ready outputs.
-
-Core capabilities include:
-
-- Structured security intake
-- Framework selection and mapping
-- Evidence intake workflows
-- Control mapping logic
-- Readiness scoring approach
-- AI-assisted compliance Q&A
-- Dynamic artifact generation
-- OSCAL-style structured output concepts
-- Security-focused data handling patterns
-
-## Example Outputs
-
-BoaOps is designed to support or generate:
-
-- System Security Plan
-- Plan of Action and Milestones
-- Security Assessment Plan
-- Security Assessment Report
-- Risk Assessment Report
-- Concept of Operations
-- Configuration Management Plan
-- Incident Response Plan
-- Continuous Monitoring documentation
-- OSCAL-style JSON outputs
-
-## Tech Stack / Concepts
-
-- Python
-- FastAPI
-- Docker
-- Pydantic
-- AWS-hosted demo environment
-- Document generation
-- Evidence intake workflows
-- Compliance mapping logic
-- AI assistant workflows
-- Readiness scoring approach
-- Secure session/data-handling concepts
-
-## What I Can Walk Through
-
-- Product demo
-- Architecture
-- Intake workflow
-- Evidence-to-output flow
-- Generated artifacts
-- Data-handling model
-- Technical design decisions
-- Private repo walkthrough by screen share when appropriate
+| Project | Customer or Engineering Problem | What I Built or Delivered |
+| --- | --- | --- |
+| **BoaOps — Decision Intelligence Platform** | Complex security decisions depend on fragmented evidence, inconsistent interpretation and manual reviews | Built a Python/FastAPI/Docker product with structured evaluation, contradiction checks, deterministic validation and human review safeguards |
+| **Enterprise DevSecOps Modernization** | Development teams faced overlapping tooling and unclear vulnerability remediation ownership | Delivered a customer-facing tooling and workflow assessment, integration tradeoffs and a phased implementation roadmap |
+| **ATO Accelerator — Workflow Automation** | Security documentation and review workflows were repetitive and inconsistent across system configurations | Built an AWS-hosted demonstration workflow that converts structured inputs into reusable technical documentation |
 
 ---
 
-# Project 2: ATO Accelerator
+## 01 — BoaOps: From Complex Decisions to Reproducible Technical Outcomes
 
-**Type:** Private MVP / RMF and ATO automation workflow  
+**Role:** Founder · Product Architect · Hands-on Builder  
+**Status:** Active private product development; selected capabilities remain subject to independent validation  
+**Stack:** Python · FastAPI · Docker · REST APIs · Structured Data · AI-Assisted Development · Automated Testing
 
-**Role:** Security automation builder  
+### The Problem
 
-**Status:** AWS-hosted demo / Private MVP
+Organizations make high-stakes decisions from fragmented inputs: technical configuration, implementation evidence, control requirements, open findings and human interpretations.
 
-**Demo:** https://drive.google.com/file/d/1qqFjIKqrebFh3PSE3VAN4NjB5YMvUas6/view?usp=drive_link
+Manual approaches make it difficult to consistently identify contradictions, trace decisions to their supporting evidence or explain why a gap remains unresolved.
 
-The demo is sanitized and intentionally excludes proprietary logic, customer data, sensitive implementation details, and private repository code.
+### Solution and Engineering Ownership
 
-**Repository:** Private  
+I designed and built BoaOps as a security decision-intelligence application that structures inputs, evaluates supporting evidence and identifies gaps and contradictions without automatically treating an uploaded file or unverified assertion as proof of implementation.
 
-## Problem
+Engineering areas I own include:
 
-ATO and RMF documentation is often slow, repetitive, and inconsistent. Teams commonly rely on static templates that do not adapt well to system type, impact level, cloud environment, deployment model, or data classification.
+- **Backend application development:** Python/FastAPI services, REST endpoints and Dockerized application workflows.
+- **Decision logic:** Structured evaluation that distinguishes implementation status, evidence sufficiency, inconsistencies and unresolved risk.
+- **Repeatability:** Deterministic snapshots, known-answer checks and regression validation to make behavior reproducible and reviewable.
+- **Human control:** Review and approval safeguards to prevent automated conclusions from substituting for an accountable decision-maker.
+- **Product development:** Turning domain-specific user problems into technical workflows, testable behavior and iterative product improvements.
 
-This creates rework, inconsistent narratives, and weak linkage between system context and required documentation.
+### Why It Matters to Commercial Engineering
 
-## What I Built
+BoaOps demonstrates full-cycle technical ownership: understanding a complex user problem, designing an application, implementing backend behavior, validating its decisions and explaining tradeoffs.
 
-I built an ATO automation workflow that dynamically generates security documentation based on structured system inputs.
+Its application domain includes CMMC, FedRAMP, NIST and related security requirements, but the underlying engineering patterns also apply to complex enterprise software:
 
-The tool uses inputs such as:
+- Structured data intake
+- Deterministic evaluation
+- Contradiction detection
+- Exception handling
+- Automated validation
+- Human-in-the-loop decisions
+- Explainable technical outcomes
 
-- System type
-- Cloud environment
-- Deployment model
-- Impact level
-- Data classification
-- Framework selection
-- Security control focus areas
-- Compliance needs
+### Product Demonstration
 
-## Example Outputs
+**[Watch the Sanitized BoaOps Demo](https://drive.google.com/file/d/1ESpZ6nhT5-fa-jemOp9fpvpo4IUulxjk/view)**
 
-The workflow supports generation of:
+The platform is not a certification, assessment or authorization authority.
 
-- ATO Summary
-- System Security Plan
-- Plan of Action and Milestones
-- Concept of Operations
-- Configuration Management Plan
-- Incident Response Plan
-- Continuous Monitoring documentation
-- Compliance recommendations
-- Control focus areas
-- Downloadable document packages
-
-## Tech Stack / Concepts
-
-- Python
-- FastAPI
-- Docker
-- AWS deployment
-- DOCX generation
-- PDF generation
-- Backend decision logic
-- RMF documentation structure
-- NIST 800-53 mapping concepts
-- Impact-level driven logic
-- Cloud environment mapping
-
-## Why It Matters
-
-This project demonstrates my ability to take a manual, compliance-heavy workflow and turn it into a repeatable software-driven process that produces usable security outputs.
+Core source code and proprietary product logic remain private. Claims here describe product capabilities and engineering methods, not independently verified customer ROI or commercial production adoption.
 
 ---
 
-# Project 3: DevSecOps Tooling Assessment
+## 02 — Enterprise DevSecOps: Turning a Tooling Problem into an Actionable Delivery Plan
 
-**Type:** Client-facing security assessment  
-**Role:** Principal DevSecOps / security advisor  
-**Status:** Delivered engagement  
+**Role:** Client-Facing Security Engineering Advisor  
+**Status:** Completed Commercial Client Engagement  
+**Technologies Evaluated:** GitHub · Azure DevOps · Veracode · Snyk · StackHawk
 
-## Problem
+### Customer Problem
 
-Organizations often adopt multiple AppSec and DevSecOps tools without a clear operating model for how findings move from discovery to prioritization, remediation, validation, and reporting.
+Application development and security teams faced overlapping tools and inconsistent paths for vulnerability triage, remediation, validation and reporting.
 
-Common issues include:
+These challenges created uncertainty about ownership and made it harder for engineers to translate findings into actionable changes.
 
-- Tool overlap
-- Inconsistent vulnerability workflows
-- Weak developer handoff
-- Unclear remediation ownership
-- Limited executive visibility
-- Poor alignment between AppSec, DevOps, and risk teams
+### Technical Approach
 
-## Scope
+The engagement involved evaluating tooling capabilities and engineering workflows rather than treating individual products as a checklist.
 
-The assessment considered tools and workflows such as:
+Areas assessed included:
 
-- GitHub
-- Azure DevOps
-- Veracode
-- Snyk
-- StackHawk
-- Vulnerability management processes
-- Secure SDLC workflows
-- Developer remediation paths
-- Security reporting needs
+- Application security tool overlap and functional gaps
+- Development workflow integrations
+- Vulnerability triage and remediation processes
+- Developer handoffs and remediation ownership
+- Technical and operational tradeoffs
+- Security reporting and workflow improvement opportunities
 
-## What I Delivered
+### What I Delivered
 
-- Current-state tooling review
-- Gap assessment
+- Current-state technical assessment
+- Gap and workflow analysis
 - Future-state recommendations
-- Phased remediation roadmap
+- Phased implementation roadmap
 - Tooling transition considerations
-- Security workflow improvements
-- Executive-facing implementation plan
+- Executive-facing technical recommendations
 
-## Outcome
+### Customer Value
 
-The work helped define a clearer path for AppSec modernization, vulnerability management alignment, developer adoption, and reduced tooling friction across development teams.
+The engagement provided a clearer technical basis for selecting improvements, prioritizing engineering changes and coordinating responsibilities across security and development teams.
 
----
+This was an advisory and delivery-planning engagement, not a completed enterprise-wide deployment. No unverified implementation savings are claimed.
 
-## Screenshots / Demo Material
+### FDE Skills Demonstrated
 
-Sanitized screenshots and demo walkthroughs can be provided for:
-
-- BoaOps dashboard
-- ATO Accelerator intake flow
-- Generated document outputs
-- AI compliance assistant workflow
-- Readiness results
-- Sample artifact package
-
-> Screenshots are intentionally limited in this public repository to avoid exposing proprietary workflows, sensitive compliance logic, or non-public product details.
+Customer discovery, enterprise workflow analysis, technical solution evaluation, architecture tradeoffs, stakeholder communication and actionable delivery planning.
 
 ---
 
-## Technical Strengths
+## 03 — ATO Accelerator: Replacing Repetitive Document Preparation with Software
 
-### Security Engineering
+**Role:** Application Builder · Solution Architect  
+**Status:** Private MVP / AWS-Hosted Demonstration  
+**Stack:** Python · FastAPI · Docker · AWS · Document Generation
 
-- Security architecture
-- Application security
-- DevSecOps
-- Vulnerability management
-- Cloud security
-- Authorization readiness
-- Risk-based remediation planning
+### The Problem
 
-### Compliance / Frameworks
+Security review teams frequently repeat manual work to interpret system details and prepare technical documentation.
 
-- RMF
-- FedRAMP
-- CMMC
-- NIST 800-53
-- NIST 800-171
-- FAR 52.204-21
-- SSPs
-- POA&Ms
-- CONMON
-- Security assessment support
+Static templates do not always adapt consistently to different cloud environments, deployment models, system types or technical requirements.
 
-### Product / Automation
+### What I Built
 
-- Founder-led MVP development
-- Python backend workflows
-- FastAPI applications
-- Dockerized deployments
-- AWS-hosted demos
-- Dynamic document generation
-- Evidence intake workflows
-- AI-assisted compliance support
-- Structured readiness outputs
+I developed an input-driven application workflow that uses structured system attributes, deployment context, impact information and selected requirements to generate reusable technical documentation.
+
+The goal was to replace repetitive template-first preparation with structured application logic.
+
+### Engineering Outcomes
+
+- Translated a repetitive process into reusable backend decision logic.
+- Connected structured technical inputs to generated documents.
+- Demonstrated software-driven workflow automation and AWS-hosted application delivery.
+- Created a repeatable approach to generating technical outputs from variable system configurations.
+
+These outcomes demonstrate application functionality and workflow design, not quantified production time savings.
+
+### Product Demonstration
+
+**[Watch the Sanitized ATO Accelerator Demo](https://drive.google.com/file/d/1qqFjIKqrebFh3PSE3VAN4NjB5YMvUas6/view?usp=drive_link)**
 
 ---
 
-## Why My Active Repos Are Private
+## What I Bring to a Forward Deployed Engineering Team
 
-My active MVP repositories are private because they contain:
+### Customer Discovery to Implementation
 
-- Proprietary product logic
-- Security-sensitive workflows
-- Compliance decision logic
-- Internal scoring concepts
-- Private architecture decisions
-- Customer-adjacent workflow assumptions
-- Non-public product roadmap details
+I work directly with stakeholders and technical teams to turn ambiguous needs into architectures, engineering priorities and actionable next steps.
 
-I do not expose core source code publicly, but I can clearly walk through the product, architecture, workflow, outputs, implementation decisions, and security considerations.
+### Hands-On Technical Breadth
+
+My experience includes AWS and Azure cloud engineering, Terraform automation, IAM, application security, DevSecOps, CI/CD and enterprise technology integrations.
+
+I also own hands-on backend application development through BoaOps using Python, FastAPI, Docker and REST APIs.
+
+### Cross-Functional Delivery
+
+I connect customer requirements with developers, infrastructure teams, product considerations and business stakeholders to drive practical technical decisions.
+
+### Engineering Judgment
+
+I favor explainable systems, reproducible testing, technically defensible decisions and clear implementation boundaries over unsupported claims or automation outputs.
 
 ---
 
-## Available for Walkthrough
+## Technical Toolkit
 
-I can walk through:
+**Product and Backend Engineering**
 
-- Live demo
-- Architecture
-- Screenshots
-- Sample generated artifacts
-- Data-handling approach
-- Technical decisions
-- Private repo structure
-- Product roadmap and tradeoffs
+Python · FastAPI · Docker · REST APIs · Git/GitHub · Automated Testing · Structured Data Workflows · AI-Assisted Development
+
+**Cloud and Infrastructure**
+
+AWS · Azure · Terraform · PowerShell · ARM Templates · IAM · Cloud Configuration · Cloud Security Architecture
+
+**Application Delivery**
+
+CI/CD · GitHub · Azure DevOps · Harness · Veracode · Invicti · API Security · Threat Modeling · DevSecOps
+
+**Customer Solutions Engineering**
+
+Requirements Discovery · Technical Troubleshooting · Solution Architecture · System Integration · Engineering Tradeoffs · Implementation Planning · Stakeholder Collaboration
+
+**Security Specialization**
+
+Application Security · Cloud Security · Security Architecture · Vulnerability Remediation · Technical Risk Evaluation · Evidence Analysis
+
+---
+
+## Demonstrations and Technical Walkthroughs
+
+These projects contain proprietary logic and potentially security-sensitive implementation details.
+
+I provide sanitized demonstrations, architecture discussions and technical design walkthroughs where appropriate.
+
+Production product code and private repositories are not publicly accessible.
+
+The public portfolio is intended to demonstrate engineering ownership, technical problem-solving and defensible implementation experience without disclosing protected intellectual property.
+
+---
+
+## Career Focus
+
+Interested in opportunities involving:
+
+- Forward Deployed Engineering
+- Forward Deployed Solutions Engineering
+- Customer Engineering
+- Solutions Architecture
+- Security Solutions Engineering
+- Cloud and Enterprise Technology Integration
+
+I am particularly interested in roles involving hands-on technical delivery, solving complex customer problems, developing practical software solutions and improving engineering outcomes.
 
 ---
 
 ## Contact
 
-**Website:** https://blackopsadvisory.ai  
-**LinkedIn:** https://www.linkedin.com/in/spencer-karenbauer-137941129/  
+**Live Portfolio:** https://spencer2306.github.io/security-readiness-portfolio/
+
+**LinkedIn:** https://www.linkedin.com/in/spencer-karenbauer-137941129/
+
+**BlackOps Advisory Group:** https://blackopsadvisory.ai
+
 **Email:** spencer.karenbauer@blackopsadvisory.ai
